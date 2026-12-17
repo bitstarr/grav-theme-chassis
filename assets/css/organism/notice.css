@@ -92,6 +92,6 @@
 
     & > * + * {
         /* flow-space https://piccalil.li/quick-tip/flow-utility/ */
-        margin-block-start: var( --flow-space, var( --font-line ) );
+        margin-block-start: var( --flow-space, var( --global-lineHeight ) );
     }
 }

@@ -20,7 +20,11 @@
             padding: .1em var( --gap-xs );
             line-height: calc( 1.2em + ( 2 * .1em ) );
             background: rgb( 0 0 0 / .6 );
+            background-color: rgb( 0 0 0 / .3 );
+            backdrop-filter: blur(15px) contrast(.7) grayscale(0) opacity(1);
             box-decoration-break: clone;
+
+            /* bg rgb( 220 220 245 /.35 ), color: #000*/
         }
     }
 
@@ -32,5 +36,7 @@
         font-size: .6em;
         color: #fff;
         background-color: rgb( 0 0 0 / .7 );
+        background-color: rgb( 0 0 0 / .3 );
+        backdrop-filter: blur(15px) contrast(.7) grayscale(0) opacity(1);
     }
 }

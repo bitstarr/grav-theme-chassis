@@ -22,7 +22,7 @@
     &:hover,
     &:focus {
         --_bg: var( --tag-backgroundColor-hover, var( --global-primary) );
-        --_txt: var( --tag-text-hover, var( --color-on-primary ) );
+        --_txt: var( --tag-text-hover, var( --global-onPrimary ) );
     }
     &:before {
         content: '';

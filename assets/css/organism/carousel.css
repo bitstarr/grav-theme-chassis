@@ -36,6 +36,11 @@
         outline-offset: var( --outline-offset, var( --outline-size ) );
     }
 
+    &:not( :hover, :focus-within ) {
+        --_sb-track: alpha( from var( --o-carousel-scrollTrack, var( --scrollbar-track ) ) / 0 );
+        --_sb-thumb: alpha( from var( --o-carousel-scrollThumb, var( --scrollbar-thumb ) ) / 0 );
+    }
+
     > * {
         /* flex: 0 0 20em; */
         flex: 0 0 auto;
