@@ -118,8 +118,7 @@
             border-bottom: .15em solid;
             border-left: .15em solid;
             transition: opacity .2s;
-        }
-/* &__link {
+        } /* &__link {
         --link-hover: var( --global-secondary );
     } */
 .pager__link[rel='prev']::after {
